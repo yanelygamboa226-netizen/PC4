@@ -1,3 +1,8 @@
+
+# Autora: Yanely Gamboa Mayhua
+# Practica Calificada 4
+# Analisis de la relacion entre horas de practica y puntaje
+# Prueba bilateral de correlacion de Pearson
 # PC4 - Sistematizacion y Metodos Estadisticos
 # Analisis reproducible con R base. Abrir el proyecto en su raiz.
 # Ejecutar desde una sesion nueva: source("analisis.R")
